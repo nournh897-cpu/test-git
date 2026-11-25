@@ -5,7 +5,7 @@ import Header from "./components/Header.jsx";
 import Navbar from "./components/Navbar.jsx";
 import StudentCard from "./components/StudentCard.jsx";
 import Footer from "./components/Footer.jsx";
-
+import StudentForm from "./components/StudentForm.jsx";
 import image from "./assets/heron.png";
 
 function App() {
@@ -52,21 +52,13 @@ function App() {
   const [filtre, setFiltre] = useState("");
 
   // Ajouter un étudiant
-  function ajouterEtudiant() {
-    const nouvelEtudiant = {
-      id: Date.now(),
-      nom: "Nouveau",
-      prenom: "Etudiant",
-      email: `nouveau${Date.now()}@gmail.com`,
-      telephone: "+216 00 000 000",
-      filiere: "Genie Logiciel et Systèmes d'Information",
-      anneeEtude: "2",
-      groupe: "GLSI 2",
-      ville: "Mahdia",
-      image: image,
+  function ajouterEtudiant(nouvelEtudiant) {
+    const etudiantAvecId ={
+      ...nouvelEtudiant,
+      id : Date.new(),
     };
 
-    setEtudiants([...etudiants, nouvelEtudiant]);
+    setEtudiants( (anciensEtudiant)=>[...anciensEtudiants, etudiantAvecId]);
   }
 
   // Supprimer un étudiant
@@ -102,6 +94,10 @@ function App() {
       <Header />
 
       <Navbar />
+      
+      <StudentForm 
+      onAjouterEtudiant={ajouterEtudiant}
+      />
 
       <div className="toolbar">
 

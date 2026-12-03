@@ -10,7 +10,7 @@ body {
 }
 
 .header {
-  background-color: #263b5e;
+  background-color: #5e262f;
   color: white;
   text-align: center;
   padding: 25px;
@@ -77,4 +77,139 @@ button {
   text-align: center;
   padding: 20px;
   margin-top: 30px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  background-color: #1b2f50;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+nav a:hover {
+  color: #ffd700;
+}
+/* Couleurs générales */
+body {
+  margin: 0;
+  background-color: #fff0f5;
+  font-family: Arial, sans-serif;
+  color: #663344;
+}
+
+/* Conteneur principal */
+.app-container {
+  background-color: white;
+  min-height: 100vh;
+}
+
+/* Header */
+header {
+  background-color: #e88eae;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  background-color: #f8c8dc;
+  padding: 18px;
+}
+
+nav a {
+  color: #74364f;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* Pages */
+.home,
+.contact {
+  background-color: white;
+  margin: 25px;
+  padding: 30px;
+  border-radius: 15px;
+  line-height: 1.8;
+}
+
+/* Titres */
+h1, h2 {
+  color: #d65f8c;
+}
+
+/* Cartes étudiants */
+.student-card {
+  background-color: #fff5f8;
+  border: 2px solid #f3b6cc;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 15px;
+  color: #663344;
+}
+
+/* Boutons */
+button {
+  background-color: #e88eae;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #cc5f88;
+}
+
+/* Footer */
+footer {
+  background-color: #e88eae;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+/* Header - partie supérieure */
+header,
+.header,
+.header-container {
+  background-color: #e88eae !important;
+  color: white !important;
+}
+
+/* Footer - partie inférieure */
+footer,
+.footer,
+.footer-container {
+  background-color: #e88eae !important;
+  color: white !important;
+}
+
+/* Fond général */
+html,
+body,
+#root {
+  background-color: #fff0f5;
+}
+
+/* Liens */
+nav a {
+  color: #8b0d3f !important;
 }
